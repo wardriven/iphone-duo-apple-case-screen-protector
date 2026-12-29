@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 620" width="640" height="620" role="img" aria-labelledby="title desc">
+  <title id="title">How template B fits the iPhone Duo Apple Case</title>
+  <desc id="desc">An exploded view shows a transparent sheet of film above the closed phone. The narrow curve follows the left hinge and the large curves face right. The film fits inside the blue case rim.</desc>
+  <defs>
+    <linearGradient id="bottom" x1="0" y1="0" x2=".98" y2=".18">
+      <stop stop-color="#343f51"/><stop offset=".07" stop-color="#121928"/><stop offset=".16" stop-color="#394860"/><stop offset=".22" stop-color="#141f30"/><stop offset=".82" stop-color="#0d1825"/><stop offset=".92" stop-color="#465268"/><stop offset="1" stop-color="#253346"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1=".1" x2=".76" y2=".9">
+      <stop stop-color="#5e7283"/><stop offset=".32" stop-color="#394d62"/><stop offset=".84" stop-color="#24374a"/><stop offset="1" stop-color="#546273"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#65717f"/><stop offset=".13" stop-color="#eff9f6"/><stop offset=".34" stop-color="#c5d1d8"/><stop offset=".49" stop-color="#899bac"/><stop offset=".75" stop-color="#43515f"/><stop offset="1" stop-color="#233144"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".18" y1=".1" x2=".75" y2=".96">
+      <stop stop-color="#042631"/><stop offset=".37" stop-color="#13534f"/><stop offset="1" stop-color="#001a27"/>
+    </linearGradient>
+    <linearGradient id="swirl" x1="0" y1=".1" x2=".7" y2=".9">
+      <stop stop-color="#015050"/><stop offset=".31" stop-color="#028a84"/><stop offset=".69" stop-color="#52d8ae"/><stop offset=".85" stop-color="#c9fd98"/><stop offset="1" stop-color="#ffffc9"/>
+    </linearGradient>
+    <linearGradient id="wave" x1=".08" y1=".28" x2=".56" y2=".83">
+      <stop stop-color="#012331"/><stop offset=".42" stop-color="#065362"/><stop offset=".82" stop-color="#017976"/><stop offset="1" stop-color="#35aca2"/>
+    </linearGradient>
+    <linearGradient id="film" x1=".06" y1="0" x2=".84" y2="1">
+      <stop stop-color="#69d6c6" stop-opacity=".56"/><stop offset=".23" stop-color="#d3fef3" stop-opacity=".50"/><stop offset=".34" stop-color="#fff" stop-opacity=".66"/>
+      <stop offset=".344" stop-color="#f8ffff" stop-opacity=".25"/><stop offset=".65" stop-color="#cbffff" stop-opacity=".12"/><stop offset=".88" stop-color="#b6f7f3" stop-opacity=".37"/><stop offset="1" stop-color="#00a891" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="1" y2=".34">
+      <stop stop-color="#128775"/><stop offset=".25" stop-color="#81c6b6"/><stop offset=".37" stop-color="#f5ffff"/><stop offset=".55" stop-color="#47af9c"/><stop offset=".87" stop-color="#d4fff8"/><stop offset="1" stop-color="#8bc7b7"/>
+    </linearGradient>
+    <filter id="blur" x="-80%" y="-70%" width="260%" height="240%"><feGaussianBlur stdDeviation="17"/></filter>
+    <filter id="tight" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5.5"/></filter>
+    <path id="body" d="M9 0H266C301 0 324 19 324 57V399C324 435 301 456 266 456H9Q0 456 0 447V9Q0 0 9 0Z"/>
+    <path id="display" d="M23 13H254C292 13 312 27 312 67V389C312 429 292 443 254 443H23Q17 443 17 437V19Q17 13 23 13Z"/>
+    <clipPath id="screen"><use xlink:href="#display"/></clipPath>
+    <path id="sheet" d="M26 16H253C281 16 309 22 309 71V385C309 434 281 440 253 440H26Q20 440 20 434V22Q20 16 26 16Z"/>
+  </defs>
+  <g transform="matrix(.96 .304 -.38 .822 260 98)">
+    <use xlink:href="#body" transform="translate(23 29)" fill="#152937" opacity=".25" filter="url(#blur)"/>
+    <use xlink:href="#body" transform="translate(8 29)" fill="#182933" opacity=".26" filter="url(#tight)"/>
+    <use xlink:href="#body" transform="translate(9 22)" fill="url(#bottom)" stroke="#172537" stroke-width="2"/>
+    <use xlink:href="#body" transform="translate(9 19)" fill="url(#bottom)" stroke="#536173" stroke-width="1"/>
+    <use xlink:href="#body" transform="translate(6 12)" fill="#101923" stroke="#091522" stroke-width="2"/>
+    <use xlink:href="#body" transform="translate(4.5 10)" fill="url(#metal)" stroke="#111c29" stroke-width="1.4"/>
+    <use xlink:href="#body" transform="translate(3 8)" fill="url(#bottom)" stroke="#222f43" stroke-width="1.5"/>
+    <path d="M132 471h27q4 0 5 3t-3 3h-27q-3 0-5-3t3-3" fill="#0b1221" stroke="#677a86" stroke-width="1"/>
+    <path d="M107 474h10m57 0h26" stroke="#07141e" stroke-dasharray="1 6" stroke-linecap="round" stroke-width="3"/>
+    <rect x="-6" y="6" width="16" height="450" rx="6" fill="url(#metal)" stroke="#51606e"/>
+    <rect x="322" y="91" width="8" height="48" rx="4" fill="url(#metal)" stroke="#202d41"/>
+    <rect x="322" y="287" width="8" height="64" rx="4" fill="url(#metal)" stroke="#202d41"/>
+    <use xlink:href="#body" fill="url(#frame)" stroke="#253a4a" stroke-width="1.4"/>
+    <use xlink:href="#body" transform="translate(1.4 1.4) scale(.991 .994)" fill="none" stroke="#a3b4c1" stroke-opacity=".47"/>
+    <use xlink:href="#display" fill="#091525" stroke="#192738" stroke-width="7"/>
+    <use xlink:href="#display" fill="url(#glass)" stroke="#060f1c" stroke-width="3.4"/>
+    <g clip-path="url(#screen)">
+      <path d="M-24 29Q155 2 159 141C163 275 223 285 355 301L344-21H-13Z" fill="url(#swirl)"/>
+      <path d="M92-8C308 92 83 214 356 300L361-28Z" fill="url(#wave)"/>
+      <path d="M-24 96C127 167 122 238 137 311C158 413 241 421 354 406V492H-22Z" fill="url(#swirl)"/>
+      <path d="M-29 151C116 220 39 396 233 483H-36Z" fill="url(#wave)"/>
+      <path d="M4 107C130 172 119 254 137 311C162 402 224 430 363 405" stroke="#e4ffe0" stroke-opacity=".49" fill="none" stroke-width="1.2"/>
+    </g>
+    <circle cx="282" cy="44" r="11.5" fill="#020a11"/><circle cx="282" cy="44" r="6.2" fill="#182333"/><circle cx="282" cy="44" r="4" fill="#090f18"/><circle cx="280" cy="42" r="1.8" fill="#33567a"/>
+    <rect x="139" y="4" width="51" height="3.6" rx="1.8" fill="#101c29"/>
+    <path d="M26 16l-82-59m82 483-82-59m350 48-82-59m82-339-82-59" stroke="#2e7e76" stroke-width="1.6" stroke-dasharray="5 6" fill="none"/>
+    <g transform="translate(-82 -59)">
+      <use xlink:href="#sheet" transform="translate(.8 2)" fill="none" stroke="#096d65" stroke-width="2.5"/>
+      <use xlink:href="#sheet" fill="url(#film)" stroke="url(#lip)" stroke-width="2.6"/>
+      <use xlink:href="#sheet" transform="translate(1.3 1.6) scale(.992 .992)" fill="none" stroke="#fff" stroke-opacity=".74" stroke-width="1.5"/>
+      <path d="M33 48V32h16M33 408v16h16M294 395q-2 26-26 29M294 61q-2-27-26-29" stroke="#fff" stroke-opacity=".85" stroke-width="2" fill="none"/>
+      <circle cx="59" cy="58" r="17" fill="#074844"/>
+      <path fill="#fff" fill-rule="evenodd" d="M53 49h6q6.6 0 6.6 4.7 0 2.8-2.9 3.9 3.6.8 3.6 4.3 0 5.1-6.9 5.1H53Zm3.7 3.1v4.2h2q3 0 3-2.1T58.8 52Zm0 7.2v4.6h2.4q3.3 0 3.3-2.4t-3.4-2.2Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+name: Fit report
+description: Tell us how the template fits your iPhone Duo and case.
+title: "[Fit] "
+body:
+  - type: dropdown
+    id: template
+    attributes:
+      label: Which outline did you use?
+      options:
+        - B (Apple Case / extra clearance)
+        - A (standard fit)
+    validations:
+      required: true
+  - type: input
+    id: case
+    attributes:
+      label: Case make and model
+      description: Include whether you have a front frame. If you use no case, say so.
+    validations:
+      required: true
+  - type: dropdown
+    id: file
+    attributes:
+      label: Source file
+      options:
+        - A4 PDF
+        - US Letter PDF
+        - SVG
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Scale check
+      description: What did both printed scales measure? For SVG, give the imported width and height in mm.
+  - type: textarea
+    id: fit
+    attributes:
+      label: How did it fit?
+      description: Mention paper or film, which edges touched, and any measured gaps or trimming. Keep personal details out of photos.
+    validations:
+      required: true

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <title>Screen protector template</title>
+  <rect x="12" y="8" width="24" height="30" rx="5" fill="#073b38"/>
+  <path d="M7 3h13q9 0 9 9v12q0 8-9 8H7q-2 0-2-2V5q0-2 2-2Z" fill="#99e9cf" fill-opacity=".86" stroke="#00685d" stroke-width="2.3"/>
+  <path d="M10 14V8h6m3 19q5 0 5-5" stroke="#00685d" fill="none" stroke-width="2"/>
+</svg>

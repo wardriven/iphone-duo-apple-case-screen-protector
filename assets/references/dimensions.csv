@@ -1,0 +1,4 @@
+quantity,width_mm,height_mm,basis,reference,source_url
+standard_fit_A,77.17,112.28,published,Apple iPhone Duo dimensional drawings - sheet 1 - active outer display,https://developer.apple.com/download/files/accessories/dimensional-drawings/iphone-duo.pdf#page=2
+extra_clearance_B,74.9,111.2,published,ZEERA ClariFit Pro Apple Case Edition - protector footprint,https://zeerawireless.com/products/zeera-clarifit-pro-iphone-duo-apple-case-screen-protector
+total_difference,2.27,1.08,calculated,A minus B across the whole pattern,

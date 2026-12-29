@@ -1,0 +1,129 @@
+* { box-sizing: border-box }
+:root {
+  --paper:#f8faf7;
+  --ink:#102d2c;
+  --body:#405957;
+  --teal:#006959;
+  --rule:#cbdad4;
+  --tint:#e6f1eb;
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color: var(--ink);
+  background:var(--paper);
+  scroll-padding:24px;
+}
+body,h1,h2,h3,ol,p { margin:0 }
+p { color:var(--body); font-size:1.04rem; line-height:1.62; text-wrap:pretty }
+strong { color:var(--ink); font-weight:650 }
+a { color:var(--teal); text-decoration-thickness:1px; text-underline-offset:.2em }
+a:hover { color:#003f38; text-decoration-thickness:2px }
+a:focus-visible,summary:focus-visible { outline:3px solid #d07913; outline-offset:5px }
+.skip { position:absolute; left:1rem; top:-6rem; z-index:10; background:white; padding:16px }
+.skip:focus { top:10px }
+.wrap { width:min(1140px,88%); margin-inline:auto }
+nav,footer .wrap { display:flex; align-items:center; gap:clamp(20px,3vw,46px) }
+nav { height:84px; border-bottom:1px solid var(--rule) }
+nav a { font-size:.96rem; color:var(--body); font-weight:600; text-decoration:none }
+nav a:hover,.inline:hover,.cut:hover { text-decoration:underline }
+.brand { margin-right:auto; display:flex; align-items:center; gap:.23em; font-size:1.22rem; font-weight:750; letter-spacing:-.045em; color:var(--ink) }
+.brand img { margin-right:.33em }
+.brand span { font-weight:450 }
+.repo { color:var(--ink) }
+.repo span,.inline span { font-family:Arial,sans-serif }
+.hero { display:grid; grid-template-columns:53% 47%; align-items:center; padding-block:clamp(30px,4.3vw,70px) }
+.intro { position:relative; z-index:1 }
+.kicker { display:flex; align-items:center; gap:12px; color:var(--teal); font:700 .78rem/1.4 "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.115em }
+.kicker::before { content:""; width:31px; height:2px; background:currentColor }
+h1 { font-size:clamp(3rem,6.18vw,5rem); line-height:1.03; font-weight:700; letter-spacing:-.064em; margin:21px 0 24px }
+.hero p { max-width:47ch; font-size:clamp(1rem,1.47vw,1.235rem); line-height:1.55 }
+.hero-art { position:relative; display:grid; place-items:center; isolation:isolate }
+.hero-art::before { content:""; position:absolute; inset:0 -5% 0 -4%; background:radial-gradient(#89aba1 1px,transparent 1.3px) 50% 50% / 18px 18px; mask-image:radial-gradient(ellipse closest-side,#000 34%,transparent 145%); opacity:.57; z-index:-1 }
+.hero-art img { display:block; width:106%; height:auto; transform:translateX(1.5%) }
+.actions { display:flex; gap:12px; margin-top:32px }
+.button,.cut { display:inline-flex; align-items:center; justify-content:center; gap:10px; text-decoration:none; font-weight:650 }
+.button { background:var(--teal); color:white; padding:16px 27px; border:1.5px solid var(--teal); border-radius:9px; font-size:1.04rem; line-height:1.28 }
+.secondary { background:transparent; color:var(--teal) }
+.button:hover { background:#004c42; color:white; border-color:#004c42 }
+.hero .note { font-size:.9rem; margin-top:15px; color:#536965; max-width:none }
+.band { background:var(--tint); padding:72px 0 55px }
+h2 { margin:14px 0 24px; font-size:clamp(2rem,3.6vw,3.2rem); font-weight:670; line-height:1.08; letter-spacing:-.053em; text-wrap:balance }
+h3 { color:var(--ink); font-size:1.32rem; letter-spacing:-.025em; line-height:1.23; font-weight:650 }
+.choices { display:grid; grid-template-columns:1fr 1fr; padding:34px 0; border-block:1px solid #b7cfc4; margin:36px 0 22px }
+article { display:flex; gap:24px; padding-right:9% }
+article + article { border-left:1px solid #b7cfc4; padding:0 0 0 9% }
+article > div { display:flex; flex-direction:column; align-items:start }
+.letter { background:var(--teal); font-size:1.7rem; font-weight:650; display:grid; place-items:center; color:white; width:54px; height:72px; border-radius:4px 15px 15px 4px; flex:none }
+.letter.regular { color:var(--ink); border:1.5px solid var(--ink); background:transparent }
+.measure { color:var(--teal); margin:6px 0 13px; font:600 1.05rem/1.4 "SFMono-Regular",Consolas,monospace }
+.cut { padding-top:22px; margin-top:auto }
+.tip { font-size:.965rem }
+.split { display:grid; grid-template-columns:37% 52%; justify-content:space-between; padding-block:80px }
+.split + .split { border-top:1px solid var(--rule) }
+.inline { display:inline-block; margin-top:22px; font-weight:620; text-decoration:none }
+ol { padding:0; list-style:none; counter-reset:steps }
+li { padding:0 0 0 51px; position:relative }
+li + li { margin-top:28px }
+li::before { counter-increment:steps; content:counter(steps,decimal-leading-zero); font:600 1.04rem/1.54 Consolas,monospace; color:var(--teal); position:absolute; left:0 }
+li p,details p { margin-top:7px }
+details { padding:20px 0; border-bottom:1px solid var(--rule) }
+details:first-child { padding-top:0 }
+summary { cursor:pointer; font-size:1.14rem; font-weight:620; letter-spacing:-.016em; line-height:1.4; display:flex; gap:32px; justify-content:space-between; list-style:none }
+summary::-webkit-details-marker { display:none }
+summary::after { content:"+"; font:1.45rem/1.08 Arial; color:var(--teal) }
+details[open] summary::after { content:"−" }
+details p { padding-right:32px }
+#faq .inline { margin-top:0 }
+footer { padding:36px 0; background:var(--ink); color:white; font-size:.94rem }
+footer a { color:#d6f6eb }
+footer a:hover { color:white }
+footer .wrap div { margin-right:auto }
+footer p { color:#c1d4ce; margin-top:7px; font-size:.88rem }
+@media (max-width:950px) {
+  .button { padding:14px 17px; font-size:1rem }
+  .hero p { max-width:39ch }
+  .hero .note { font-size:.84rem }
+  .band,.split { padding-block:50px }
+  article { gap:17px; padding-right:6% }
+  article + article { padding-left:6% }
+  .letter { width:41px; height:57px; font-size:1.38rem }
+  .split { grid-template-columns:37% 56% }
+  footer .wrap { gap:16px }
+}
+@media (max-width:760px) {
+  nav { height:68px }
+  nav > a:not(.brand,.repo) { display:none }
+  .brand { font-size:1.13rem }
+  .hero { grid-template-columns:1fr; padding:40px 0 16px }
+  h1 { font-size:clamp(2.32rem,10.7vw,4.5rem); margin:16px 0 }
+  .hero p { font-size:1.05rem; max-width:50ch }
+  .actions { margin-top:23px; gap:10px }
+  .button { gap:7px; padding:14px 18px }
+  .hero-art { max-width:375px; margin:10px auto 0 }
+  .hero-art img { width:100%; transform:none }
+  .hero-art::before { inset:0 }
+  .choices,.split { display:block }
+  .choices { padding-block:24px; margin-top:26px }
+  article { padding-right:0 }
+  article + article { border-left:0; border-top:1px solid #b7cfc4; margin-top:26px; padding:26px 0 0 }
+  h2 { font-size:2.25rem; margin-bottom:18px }
+  h3 { font-size:1.17rem }
+  p { font-size:1rem }
+  .cut { padding-top:12px }
+  .split > div:first-child { margin-bottom:36px }
+  li { padding-left:36px }
+  details p { padding-right:5px }
+  footer .wrap { flex-wrap:wrap; gap:18px }
+  footer .wrap div { width:100% }
+}
+@media (max-width:440px) {
+  .button { padding:14px 6px; font-size:.95rem; flex:1 1 auto }
+  .hero .note { font-size:.81rem }
+  .letter { width:34px; height:48px; font-size:1.13rem }
+  .kicker { font-size:.73rem }
+  .choices article { gap:14px }
+}
+@media print {
+  nav,.hero-art,footer,.band,.split,.actions,.hero .note,.kicker,.skip { display:none }
+  .hero { display:block }
+  h1 { font-size:2rem }
+  .intro::after { content:"To print at full scale, download the A4 or US Letter PDF at https://wardriven.github.io/iphone-duo-apple-case-screen-protector/ and print it at 100%."; display:block; margin-top:12pt }
+}

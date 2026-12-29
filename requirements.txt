@@ -1,0 +1,4 @@
+# PDF generation
+reportlab==4.4.9
+# Independent measurement of the generated PDFs
+pdfplumber==0.11.9
